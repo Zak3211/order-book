@@ -1,5 +1,5 @@
 CXX      ?= g++
-STD      := -std=c++20
+STD      := -std=c++23
 WARNINGS := -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion
 
 RELEASE_FLAGS := -O2 -DNDEBUG
